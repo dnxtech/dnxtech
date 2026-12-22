@@ -1,5 +1,6 @@
-![Dhananjay Singh — Web3, AI and software development](https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:155e75&height=140&section=header&text=Dhananjay%20Singh&fontSize=38&fontColor=ffffff)
+![Abstract blue digital wave](https://images.unsplash.com/photo-1758073519996-6d3c63b4922c?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)
 
+# Dhananjay Singh
 **Web3 Developer | AI Builder | Software Developer**
 
 I'm an aspiring Web3 developer exploring decentralized applications, blockchain infrastructure and AI-powered workflows. I enjoy learning through hands-on projects, hackathons and independent experimentation, and I'm interested in how emerging technologies can solve real-world problems.
