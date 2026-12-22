@@ -1,107 +1,41 @@
-Hey, I'm Dhananjay Singh 👋
+![Dhananjay Singh — Web3, AI and software development](https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:155e75&height=140&section=header&text=Dhananjay%20Singh&fontSize=38&fontColor=ffffff)
 
-Web3 Developer | AI Builder | Software Developer
+**Web3 Developer | AI Builder | Software Developer**
 
-I'm an aspiring Web3 developer with an interest in building decentralized applications, exploring blockchain ecosystems, and understanding how emerging technologies can solve real-world problems. My technical interests span Solidity, smart contracts, Ethereum, and blockchain infrastructure, alongside AI agents, automation, and full-stack development.
+I'm an aspiring Web3 developer exploring decentralized applications, blockchain infrastructure and AI-powered workflows. I enjoy learning through hands-on projects, hackathons and independent experimentation, and I'm interested in how emerging technologies can solve real-world problems.
 
-I enjoy experimenting with different technologies, building AI-powered workflows, and exploring the intersection of artificial intelligence and decentralized systems. With a foundation in programming and web development, I'm continuously expanding my technical knowledge through hands-on projects, hackathons, and independent exploration.
+## Areas of focus
 
----
+Smart contracts and decentralized applications with Solidity and Ethereum; Stellar, Soroban and OpenZeppelin tooling; AI agents and automation; and full-stack development.
 
-🧭 What I'm Focused On
+## Technology
 
-- Exploring smart contract development using Solidity.
-- Learning Ethereum architecture and decentralized application development.
-- Exploring Stellar, Soroban, and OpenZeppelin tooling.
-- Building and experimenting with AI agents and multi-agent workflows.
-- Developing AI-powered automation and orchestration systems.
-- Improving my software engineering and full-stack development skills.
+![Solidity, Ethereum, JavaScript, TypeScript, React, Node.js, Python and Git](https://skillicons.dev/icons?i=solidity,ethereum,js,ts,react,nodejs,python,git)
 
----
+**Languages:** Python, C, JavaScript, TypeScript
 
-🛠️ Technical Skills
+**Frontend:** HTML5, CSS3, React.js
 
-Programming Languages
+**Backend and data:** Node.js, REST APIs, MySQL, MongoDB (basic)
 
-"Python" "C" "JavaScript" "TypeScript"
+**Web3:** Solidity, Ethereum, smart contracts, Stellar, Soroban, OpenZeppelin
 
-Frontend Development
+**AI and automation:** AI agents, multi-agent workflows, orchestration, Claude Code
 
-"HTML5" "CSS3" "JavaScript" "React.js"
+**Tools:** Git, GitHub, VS Code, Postman
 
-Backend & Databases
+**Foundations:** Object-oriented programming, basic DSA, problem solving, API integration
 
-"REST APIs" "MySQL" "MongoDB (Basic)" "Node.js"
+## What I'm exploring
 
-Web3 & Blockchain
+Smart contract experiments and decentralized application concepts; AI-assisted development systems, agent-based workflows and developer tools; Web3 hackathon projects, blockchain integrations and AI + Web3 applications.
 
-"Solidity" "Ethereum" "Smart Contracts" "Stellar" "Soroban" "OpenZeppelin"
+## Currently learning
 
-AI & Automation
+Solidity and smart contract development, Ethereum fundamentals, Soroban and the Stellar ecosystem, blockchain security and smart contract best practices, AI agent architectures, and better software architecture and development workflows.
 
-"AI Agents" "Multi-Agent Workflows" "AI Automation" "Workflow Orchestration" "Claude Code"
+## Let's connect
 
-Developer Tools
-
-"Git" "GitHub" "VS Code" "Postman"
-
-Computer Science Fundamentals
-
-"Object-Oriented Programming" "Basic DSA" "Problem Solving" "API Integration"
-
----
-
-🤖 AI & Automation
-
-I'm particularly interested in how AI can improve software development and automate complex workflows.
-
-Some areas I'm exploring:
-
-- Designing multi-agent systems for structured development tasks.
-- Building AI-assisted hackathon workflows, from idea exploration to development orchestration.
-- Experimenting with autonomous agents and task-based automation.
-- Integrating AI capabilities into practical software applications.
-- Exploring the possibilities of combining AI with Web3 infrastructure.
-
----
-
-🚀 What I'm Building
-
-My interests revolve around projects that combine software engineering, AI, and blockchain technology.
-
-- Smart contract experiments and decentralized application concepts.
-- AI-assisted development systems and agent-based workflows.
-- Web3 hackathon projects and blockchain integrations.
-- Automation tools and developer-focused applications.
-- Experiments involving AI × Web3 applications.
-
----
-
-📚 Currently Learning
-
-- Solidity and smart contract development.
-- Ethereum development fundamentals.
-- Soroban smart contracts and the Stellar ecosystem.
-- Blockchain security and smart contract best practices.
-- Advanced AI agent architectures and orchestration.
-- Better software architecture and development workflows.
-
----
-
-📊 GitHub Overview
-
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=dnxcore&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=dnxcore&layout=compact&theme=transparent&hide_border=true)
-
----
-
-🤝 Let's Connect
-
-I'm always interested in connecting with developers, builders, and people working around Web3, AI, and emerging technologies.
-
-Open to: Web3 collaborations · Hackathons · Open-source projects · Developer communities
-
----
+I'm interested in connecting with developers and builders working on Web3, AI and emerging technologies. Open to Web3 collaborations, hackathons, open-source projects and developer communities.
 
 <sub>Learning, building, experimenting — one project at a time.</sub>
