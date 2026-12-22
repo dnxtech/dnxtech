@@ -1,5 +1,6 @@
 ![Abstract blue digital wave](https://images.unsplash.com/photo-1758073519996-6d3c63b4922c?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)
 
+# DNX
 
 **Web3 Developer | AI Builder | Software Developer**
 
