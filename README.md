@@ -1,4 +1,4 @@
-![Abstract blue digital wave](https://images.unsplash.com/photo-1758073519996-6d3c63b4922c?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)
+<img align="right" width="240" alt="Abstract blue pattern" src="Abstract-images-2016011146-800px%20%281%29.png">
 
 # DNX
 
